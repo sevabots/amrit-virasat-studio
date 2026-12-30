@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   macos:
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,7 +25,7 @@ jobs:
       - name: Build macOS disk image
         run: packaging/mac/build_dmg.sh
       - name: Check macOS package
-        run: python -m pytest -q tools/test_mac_package.py
+        run: .venv/bin/python -m pytest -q tools/test_mac_package.py
       - uses: actions/upload-artifact@v4
         with:
           name: macos-package
@@ -78,4 +78,8 @@ jobs:
         run: |
           VERSION="$(cat packaging/mac/VERSION)"
           if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then TAG="$GITHUB_REF_NAME"; else TAG="v$VERSION"; fi
-          gh release create "$TAG" release-assets/* --title "Amrit Virasat $TAG" --generate-notes
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" release-assets/* --clobber
+          else
+            gh release create "$TAG" release-assets/* --title "Amrit Virasat $TAG" --generate-notes
+          fi
