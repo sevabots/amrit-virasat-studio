@@ -1,0 +1,50 @@
+# Amrit Virasat Studio — Python libraries.   Install everything with:  ./setup.sh
+# ਅਮ੍ਰਿਤ ਵਿਰਾਸਤ Studio — Python libraries.   ਸਭ ਕੁਝ ਲਾਉਣ ਲਈ:  ./setup.sh
+#
+# Works with Python 3.9 – 3.13. Everything here is permissively licensed or LGPL; see THIRD_PARTY_NOTICES.md. GPL-3.0 packages are optional and NOT listed (see the bottom).
+
+# ── Interface ──
+PySide6-Essentials>=6.8,<6.13   # Qt for Python, LGPL-3.0 (Python 3.9 gets 6.10.x, newer Pythons 6.11/6.12)
+PySide6-Addons>=6.8,<6.13       # QtMultimedia: video preview, audio in Arrange/Sing. Not the PySide6 meta package:
+                                #   it also pulls WebEngine (683 MB) + Pdf, which the Studio never imports
+
+# ── Audio core ──
+numpy==1.26.4
+scipy==1.12.0
+librosa==0.10.2.post1   # 0.10.1 needs pkg_resources (setuptools), which Python 3.12 venvs no longer have: every music tool failed in the Mac download
+soundfile==0.12.1
+pygame==2.5.2             # Sequencer playback (LGPL-2.1)
+sounddevice==0.5.6        # microphone + real-time engine
+pyloudnorm==0.2.0         # loudness (LUFS) for YouTube / Spotify targets
+mido==1.3.3               # MIDI in/out
+python-rtmidi==1.5.8      # live MIDI keyboard / pads
+noisereduce==3.0.3        # noise reduction (second method)
+pydub==0.25.1
+pillow==11.3.0            # images, video frames, cover art
+
+# ── Text, speech, documents ──
+gTTS>=2.5,<3                  # 📖 Voice Studio default voice (Google, online; MIT)
+faster-whisper==1.2.1     # speech → text (the model downloads on first use)
+av>=11,<16                    # faster-whisper 1.2.1 calls av.open(metadata_errors=…), gone in PyAV 16+: every transcription failed
+pdfplumber==0.11.0        # PDF → audiobook / notebook sources
+SpeechRecognition==3.10.1
+keyring==25.6.0           # API keys you add in ⚙️ Brains & Models go to the macOS Keychain (MIT)
+python-pptx==1.0.2        # 📓 Notebook → PowerPoint export (MIT; brings lxml BSD and XlsxWriter BSD)
+XlsxWriter>=3.2,<4        # 📓 Notebook → Excel export (BSD-2-Clause)
+
+# ── Not pip packages: installed by setup.sh with Homebrew ──
+#   ffmpeg   — every audio/video conversion
+#   yt-dlp   — download from links (needs Python 3.10+, so it is installed by Homebrew, not here)
+#   deno     — needed by yt-dlp for YouTube
+
+# ── Optional AI (large; each has a fallback, the Studio tells you when it would help) ──
+#   🎙 Voice Rescue best AI:  the '📦 Install best AI' button (audio-separator + torch, ~2 GB)
+#   📥 Stems AI:              the '📦 Install AI split' button
+#   tools/doctor.py lists the rest (DeepFilterNet, voicefixer, Parler-TTS, …).
+#   AI text/image/video models: none are required. Add local ones (Ollama, LM Studio, llama.cpp/MLX) or cloud
+#   APIs with your own key (Gemini, Nano Banana, Gemini Omni, Claude, OpenAI, OpenRouter) in ⚙️ Brains & Models.
+
+# ── Optional, GPL-3.0 — NOT installed by default ──
+#   pedalboard   only for hosting your own VST3/AU plugins (the Studio has its own effects)
+#   edge-tts     Microsoft Edge online voices (other voices work without it)
+#   Installing them is your own choice; see THIRD_PARTY_NOTICES.md.

@@ -1,7 +1,6 @@
 # Third-party notices
 
-Amrit Virasat Studio's own code is under the PolyForm Noncommercial License 1.0.0 (see `LICENSE` and
-`NOTICE`). It uses the software below, which keeps its own license. Nothing here is bundled into the
+Amrit Virasat Studio's own code is licensed under Apache-2.0 (see `LICENSE` and `NOTICE`). It uses the software below, which keeps its own license. Nothing here is bundled into the
 repository except the Mukta Mahee font; everything else is installed by `setup.sh` or by you.
 
 Licenses were read from each package's metadata in October 2026. This is a summary, not legal advice.
@@ -23,17 +22,17 @@ Licenses were read from each package's metadata in October 2026. This is a summa
 | pdfplumber | reading PDFs | MIT |
 | pydub | audio conversion | MIT |
 | pillow | images, video frames, cover art | MIT-CMU (HPND) |
-| keyring | storing your API keys in the macOS Keychain | MIT |
+| keyring | storing your API keys with the operating system credential store | MIT |
 | python-pptx, lxml | 📓 Notebook → PowerPoint (.pptx) | MIT, BSD-3-Clause |
 | XlsxWriter | 📓 Notebook → Excel (.xlsx) | BSD-2-Clause |
 | SpeechRecognition | speech input | BSD |
 | requests | web requests | Apache-2.0 |
 
-## External tools (installed with Homebrew, run as separate programs)
+## External tools (installed as separate programs by the platform package or by you)
 
 | Tool | Used for | License |
 |---|---|---|
-| ffmpeg | every audio/video conversion | LGPL-2.1+ (Homebrew builds may include GPL parts) |
+| ffmpeg | every audio/video conversion | LGPL-2.1+ (build configuration can include GPL parts) |
 | yt-dlp | downloading from links | Unlicense |
 | deno | needed by yt-dlp for YouTube | MIT |
 

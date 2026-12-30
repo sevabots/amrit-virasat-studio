@@ -1,0 +1,42 @@
+# environments and caches
+.venv/
+.venv_indicf5/
+__pycache__/
+*.pyc
+.DS_Store
+
+# old copies kept beside the live files
+*.bak_*
+*.bak-*
+
+# audio, video and source books stay on the machine
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.npy
+*.pdf
+
+# doctor ਦੀ ਰਿਪੋਰਟ (ਹਰ ਵਾਰ ਨਵੀਂ ਬਣਦੀ ਹੈ)
+doctor_report.txt
+
+# ਕੰਮ ਦੇ ਨਤੀਜੇ (ਆਵਾਜ਼/ਵੀਡੀਓ) — Mac ਉੱਤੇ ਹੀ ਰਹਿੰਦੇ ਹਨ
+stems_library/
+media_library/
+voice_rescue/
+ai_creations/
+
+# ਪਰ ਇਹ ਪ੍ਰੋਜੈਕਟ ਦਾ ਹਿੱਸਾ ਹਨ, git ਵਿੱਚ ਰੱਖੋ:
+!_archive/backups/
+!_archive/backups/*
+!sounds/*.wav
+dist/
+
+# private and generated material
+books/giani_harbhajan_singh_japji/
+audiobooks/
+pro_outputs/
+profile_update.bundle
+.claude/
+*.bak*

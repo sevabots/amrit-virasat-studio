@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Amrit Virasat
+Comment=Punjabi-first desktop studio for music and audio
+Exec=amrit-virasat
+Icon=audio-x-generic
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;Music;
+StartupNotify=true

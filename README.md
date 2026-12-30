@@ -5,7 +5,7 @@
 <p align="center"><b>A Punjabi-first desktop studio for old recordings, music and audiobooks. Free, as seva.</b><br>
 <span lang="pa">ਪੁਰਾਣੀਆਂ ਰਿਕਾਰਡਾਂ, ਸੰਗੀਤ ਅਤੇ ਆਡੀਓਬੁੱਕਾਂ ਲਈ ਪੰਜਾਬੀ desktop studio — ਸੇਵਾ ਵਜੋਂ ਮੁਫ਼ਤ।</span></p>
 
-<p align="center"><a href="https://github.com/gurpreetsingh5523-source/amrit-virasat-studio/releases/latest"><b>⬇ Download for Mac (Apple Silicon)</b></a> · <a href="https://sevabots.com/amrit-virasat.html">sevabots.com</a></p>
+<p align="center"><a href="https://github.com/sevabots/amrit-virasat-studio/releases/latest"><b>⬇ Download for macOS, Windows and Linux</b></a> · <a href="https://sevabots.com/amrit-virasat.html">sevabots.com</a></p>
 
 ![Arrange: a Punjabi folk-style piece with dhol, dholki, chimta, tumbi, harmonium, bansuri and bass](docs/images/virasat-arrange-geet.png)
 
@@ -32,9 +32,13 @@ This repository holds the downloads, samples and help. The studio runs on your o
 
 ![Voice Studio with two Punjabi paragraphs](docs/images/virasat-voice-studio.png)
 
-## Install (Mac)
+## Install
 
-1. Download `AmritVirasat-<version>-arm64.dmg` from [Releases](https://github.com/gurpreetsingh5523-source/amrit-virasat-studio/releases/latest).
+Downloads for macOS, Windows and Linux are attached to each [GitHub Release](https://github.com/sevabots/amrit-virasat-studio/releases/latest).
+
+### macOS (Apple Silicon)
+
+1. Download `AmritVirasat-<version>-arm64.dmg` from [Releases](https://github.com/sevabots/amrit-virasat-studio/releases/latest).
 2. Open it and drag **Amrit Virasat** to **Applications**.
 3. Open it. The first time, macOS says it cannot check the app (it is not notarized by Apple yet): open
    **System Settings → Privacy & Security** and press **Open Anyway**.
@@ -48,13 +52,17 @@ Tested on a 16 GB Mac. The optional best voice separation (**📦 Install best A
 Your files stay on your computer. Online parts are optional and only run when you choose them: Google and Gemini
 voices, YouTube links, and AI models you connect yourself.
 
-Windows and Linux: later.
+### Windows (64-bit)
+
+Download `AmritVirasat-<version>-Windows-x64.zip`, extract it, and open `Launch-Amrit-Virasat.bat`. The first launch installs Python 3.12 and the Studio's libraries; allow internet access and a few minutes.
+
+### Linux (64-bit)
+
+Install `AmritVirasat-<version>-Linux-amd64.deb` with your distribution's package installer, then launch **Amrit Virasat** from the app menu. On first launch it installs Python 3.12 and the Studio's libraries; allow internet access and a few minutes.
 
 ## Licence
 
-Free for noncommercial use: personal use, study, research, gurdwaras, schools, charities and other noncommercial
-organisations ([PolyForm Noncommercial 1.0.0](LICENSE), see [NOTICE](NOTICE)). Companies and any commercial use
-need written permission first. Open-source parts and their licences: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Amrit Virasat Studio is open source under the [Apache License 2.0](LICENSE), see [NOTICE](NOTICE). Dependencies and bundled fonts retain their own licences; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 The Mac app also carries [uv](https://github.com/astral-sh/uv) (MIT / Apache-2.0) to set up Python; on a Mac
 without FFmpeg, setup downloads the [static-ffmpeg](https://pypi.org/project/static-ffmpeg/) builds.
 
